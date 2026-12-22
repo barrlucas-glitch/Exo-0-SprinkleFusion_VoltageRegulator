@@ -21,8 +21,6 @@ One entry per decision: what we chose, why, and what it depends on. Newest first
 - TI LM7480 + N-channel FETs: its 5 µA shutdown current breaks the 7 µA off-current limit (SF 2.5).
 
 **Depends on:**
-- SF 1.1 being revised from 3.0–12.6 V to 5.0–7.3 V (Greg and Edwin to approve).
 - Gate Zener: the gate is rated only −16 V, the same as the survive voltage, so the Zener is required.
-- Still to read from the datasheet: hot on-resistance (Fig. 8 p5) and the transient thermal graph for 20 A for 1 s (the SOA graph only goes to 1 ms).
 
 **Numbers:** `sprinklefusion/calculations/sprinklefusion_calculations.xlsx`, MOSFET and Protection sheets.
