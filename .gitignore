@@ -1,0 +1,22 @@
+# KiCad: backups, caches and per-user settings
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.lck
+~*.lck
+_autosave-*
+\#auto_saved_files#
+*.bak
+*-bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+
+# LTspice: large result files (keep the .asc schematics)
+*.raw
+*.log
+*.op.raw
+
+# Operating system clutter
+.DS_Store
+Thumbs.db
+desktop.ini
