@@ -22,8 +22,6 @@ One entry per decision: what we chose, why, and what it depends on. Newest first
 
 **Numbers:** `sprinklefusion/calculations/sprinklefusion_calculations.xlsx`, Gate drive sheet.
 
-## 2026-12-22: Sprinklefusion power MOSFET (proposed, needs review)
-
 **Proposed:** Infineon IPD90P04P4L-04 (P-channel, 40 V, TO-252/DPAK), used twice: power switch and reverse-battery FET, with a 10 V gate Zener.
 
 **Why:**
