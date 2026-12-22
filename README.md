@@ -40,5 +40,4 @@ Both boards use **KiCad [version]** (check in KiCad under Help → About). Don't
 
 - Put a source link next to every number.
 - Everything for both boards lives in this repo.
-- No e-matches or pyro on anything we build until Greg and Edwin have taught us how to handle them.
 - Set the power supply current limit before connecting anything. Nobody runs a high-current test alone.
