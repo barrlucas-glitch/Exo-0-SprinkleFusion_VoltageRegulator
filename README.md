@@ -25,7 +25,7 @@ docs/                    Reviews, slides and links to the requirements sheet
 
 ## KiCad version
 
-Both boards use **KiCad 10.00.9** (check in KiCad under Help → About). Don't open a project in a newer version: KiCad upgrades the files and the other person's older KiCad can't read them.
+Both boards use **KiCad 10.0.9** (check in KiCad under Help → About). Don't open a project in a newer version: KiCad upgrades the files and the other person's older KiCad can't read them.
 
 ## How we work
 
